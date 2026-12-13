@@ -1,1 +1,7 @@
-assets
+# Python cache from scripts/build_assets.py
+__pycache__/
+*.pyc
+
+# OS clutter
+.DS_Store
+Thumbs.db

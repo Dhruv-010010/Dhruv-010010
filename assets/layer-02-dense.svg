@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-label="Layer 02, Dense: tech stack: languages, frameworks &amp; tools">
+<title>Layer 02, Dense: tech stack: languages, frameworks &amp; tools</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.halo{transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:0;transform:scale(.5)}12%{opacity:1;transform:scale(1)}45%,100%{opacity:0;transform:scale(1.5)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes breathe{50%{opacity:.6}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sig{display:none}}
+</style>
+<line x1="250" y1="0" x2="250" y2="10" stroke="#334155" stroke-width="2"/><line x1="250" y1="0" x2="250" y2="10" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<line x1="750" y1="0" x2="750" y2="10" stroke="#334155" stroke-width="2"/><line x1="750" y1="0" x2="750" y2="10" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<line x1="250" y1="10" x2="500" y2="10" stroke="#334155" stroke-width="2"/><line x1="250" y1="10" x2="500" y2="10" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<line x1="750" y1="10" x2="500" y2="10" stroke="#334155" stroke-width="2"/><line x1="750" y1="10" x2="500" y2="10" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<line x1="500" y1="10" x2="500" y2="18" stroke="#334155" stroke-width="2"/><line x1="500" y1="10" x2="500" y2="18" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<path d="M494,18 L506,18 L500,26 Z" fill="#7DD3FC"/>
+<rect x="300" y="30" width="400" height="50" rx="12" fill="#0B0F1A"/>
+<rect x="300" y="30" width="400" height="50" rx="12" fill="#7DD3FC" fill-opacity=".09" stroke="#7DD3FC" stroke-width="1.5"/>
+<rect x="296" y="26" width="408" height="58" rx="15" fill="none" stroke="#7DD3FC" opacity="0" style="animation:breathe 3s ease-in-out infinite"/>
+<text x="500" y="52" font-size="20" font-weight="700" fill="#7DD3FC" text-anchor="middle">Dense</text>
+<text x="500" y="70" font-size="13.5" fill="#94A3B8" text-anchor="middle">tech stack: languages, frameworks &amp; tools</text>
+<text class="mono" x="282" y="60" font-size="14" fill="#64748B" text-anchor="end" textLength="67.2" lengthAdjust="spacing" xml:space="preserve">layer 02</text>
+<text class="mono" x="718" y="60" font-size="14" fill="#64748B">y = σ(Wx + b)</text>
+<line x1="500" y1="80" x2="500" y2="92" stroke="#334155" stroke-width="2"/><line x1="500" y1="80" x2="500" y2="92" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="4 10" style="animation:flow 1.4s linear infinite"/>
+<path d="M494,92 L506,92 L500,100 Z" fill="#7DD3FC"/>
+</svg>
