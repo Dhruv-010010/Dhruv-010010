@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-label="Attention weights for what Dhruv is focused on: building a deep-learning project 0.34, learning Transformers 0.24, learning Vision Mamba (Vim) 0.20, seeking open-source collaboration 0.12, seeking help developing new deep-learning architectures 0.10. Beside it, a causal self-attention map over the sentence: I learn how things try to learn what they should learn.">
+<title>Attention weights for what Dhruv is focused on: building a deep-learning project 0.34, learning Transformers 0.24, learning Vision Mamba (Vim) 0.20, seeking open-source collaboration 0.12, seeking help developing new deep-learning architectures 0.10. Beside it, a causal self-attention map over the sentence: I learn how things try to learn what they should learn.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.halo{transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:0;transform:scale(.5)}12%{opacity:1;transform:scale(1)}45%,100%{opacity:0;transform:scale(1.5)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@keyframes grow{from{transform:scaleX(0)}}@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sig{display:none}}
+</style>
+<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#FDBA74"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#1E293B"/></pattern>
+<rect width="1000" height="352" rx="18" fill="#0B0F1A"/>
+<rect width="1000" height="352" rx="18" fill="url(#dots)" opacity=".7"/>
+<rect x=".5" y=".5" width="999" height="351" rx="18" fill="none" stroke="#1E293B"/>
+<text class="mono" x="40" y="50" font-size="13" fill="#FDBA74" text-anchor="start" textLength="241.8" lengthAdjust="spacing" xml:space="preserve">attn(query="dhruv", keys=focus)</text>
+<text class="mono" x="968" y="50" font-size="12" fill="#64748B" text-anchor="end" textLength="201.6" lengthAdjust="spacing" xml:space="preserve">self-attention · causal mask</text>
+<rect x="40" y="84" width="78" height="20" rx="10" fill="#FDBA74" opacity=".14"/>
+<text class="mono" x="79" y="98" font-size="11" fill="#FDBA74" text-anchor="middle" textLength="52.8" lengthAdjust="spacing" xml:space="preserve">building</text>
+<text x="132" y="99" font-size="15" fill="#E2E8F0">a deep-learning project</text>
+<text class="mono" x="640" y="99" font-size="14" fill="#FDBA74" text-anchor="end" textLength="33.6" lengthAdjust="spacing" xml:space="preserve" style="animation:fade .6s ease 0.85s both">0.34</text>
+<rect x="132" y="110" width="508" height="6" rx="3" fill="#1E293B"/>
+<rect x="132" y="110" width="431.8" height="6" rx="3" fill="url(#bar)" style="transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) 0.25s both"/>
+<rect x="40" y="132" width="78" height="20" rx="10" fill="#7DD3FC" opacity=".14"/>
+<text class="mono" x="79" y="146" font-size="11" fill="#7DD3FC" text-anchor="middle" textLength="52.8" lengthAdjust="spacing" xml:space="preserve">learning</text>
+<text x="132" y="147" font-size="15" fill="#E2E8F0">Transformers</text>
+<text class="mono" x="640" y="147" font-size="14" fill="#7DD3FC" text-anchor="end" textLength="33.6" lengthAdjust="spacing" xml:space="preserve" style="animation:fade .6s ease 1s both">0.24</text>
+<rect x="132" y="158" width="508" height="6" rx="3" fill="#1E293B"/>
+<rect x="132" y="158" width="304.8" height="6" rx="3" fill="url(#bar)" style="transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) 0.4s both"/>
+<rect x="40" y="180" width="78" height="20" rx="10" fill="#7DD3FC" opacity=".14"/>
+<text class="mono" x="79" y="194" font-size="11" fill="#7DD3FC" text-anchor="middle" textLength="52.8" lengthAdjust="spacing" xml:space="preserve">learning</text>
+<text x="132" y="195" font-size="15" fill="#E2E8F0">Vision Mamba (Vim) architecture</text>
+<text class="mono" x="640" y="195" font-size="14" fill="#7DD3FC" text-anchor="end" textLength="33.6" lengthAdjust="spacing" xml:space="preserve" style="animation:fade .6s ease 1.15s both">0.20</text>
+<rect x="132" y="206" width="508" height="6" rx="3" fill="#1E293B"/>
+<rect x="132" y="206" width="254" height="6" rx="3" fill="url(#bar)" style="transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) 0.55s both"/>
+<rect x="40" y="228" width="78" height="20" rx="10" fill="#86EFAC" opacity=".14"/>
+<text class="mono" x="79" y="242" font-size="11" fill="#86EFAC" text-anchor="middle" textLength="46.2" lengthAdjust="spacing" xml:space="preserve">seeking</text>
+<text x="132" y="243" font-size="15" fill="#E2E8F0">collaboration on open-source projects</text>
+<text class="mono" x="640" y="243" font-size="14" fill="#86EFAC" text-anchor="end" textLength="33.6" lengthAdjust="spacing" xml:space="preserve" style="animation:fade .6s ease 1.3s both">0.12</text>
+<rect x="132" y="254" width="508" height="6" rx="3" fill="#1E293B"/>
+<rect x="132" y="254" width="152.4" height="6" rx="3" fill="url(#bar)" style="transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) 0.7s both"/>
+<rect x="40" y="276" width="78" height="20" rx="10" fill="#86EFAC" opacity=".14"/>
+<text class="mono" x="79" y="290" font-size="11" fill="#86EFAC" text-anchor="middle" textLength="46.2" lengthAdjust="spacing" xml:space="preserve">seeking</text>
+<text x="132" y="291" font-size="15" fill="#E2E8F0">help developing new deep-learning architectures</text>
+<text class="mono" x="640" y="291" font-size="14" fill="#86EFAC" text-anchor="end" textLength="33.6" lengthAdjust="spacing" xml:space="preserve" style="animation:fade .6s ease 1.45s both">0.10</text>
+<rect x="132" y="302" width="508" height="6" rx="3" fill="#1E293B"/>
+<rect x="132" y="302" width="127" height="6" rx="3" fill="url(#bar)" style="transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) 0.85s both"/>
+<text class="mono" x="40" y="334" font-size="11" fill="#64748B" text-anchor="start" textLength="270.6" lengthAdjust="spacing" xml:space="preserve">weights are softmax-normalised · Σ = 1.00</text>
+<text class="mono" transform="translate(782.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">I</text>
+<text class="mono" transform="translate(800.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">learn</text>
+<text class="mono" transform="translate(818.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">how</text>
+<text class="mono" transform="translate(836.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">things</text>
+<text class="mono" transform="translate(854.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">try</text>
+<text class="mono" transform="translate(872.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">to</text>
+<text class="mono" transform="translate(890.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">learn</text>
+<text class="mono" transform="translate(908.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">what</text>
+<text class="mono" transform="translate(926.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">they</text>
+<text class="mono" transform="translate(944.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">should</text>
+<text class="mono" transform="translate(962.5,118) rotate(-90)" font-size="10.5" fill="#94A3B8">learn</text>
+<text class="mono" x="762" y="136.5" font-size="10.5" fill="#94A3B8" text-anchor="end">I</text>
+<rect x="770" y="124" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="1"/>
+<rect x="788" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="806" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="824" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="842" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="860" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="878" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="124" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="154.5" font-size="10.5" fill="#94A3B8" text-anchor="end">learn</text>
+<rect x="770" y="142" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.36"/>
+<rect x="788" y="142" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.93"/>
+<rect x="806" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="824" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="842" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="860" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="878" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="142" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="172.5" font-size="10.5" fill="#94A3B8" text-anchor="end">how</text>
+<rect x="770" y="160" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.38"/>
+<rect x="788" y="160" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.63"/>
+<rect x="806" y="160" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.65"/>
+<rect x="824" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="842" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="860" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="878" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="160" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="190.5" font-size="10.5" fill="#94A3B8" text-anchor="end">things</text>
+<rect x="770" y="178" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.33"/>
+<rect x="788" y="178" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.53"/>
+<rect x="806" y="178" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.36"/>
+<rect x="824" y="178" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.68"/>
+<rect x="842" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="860" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="878" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="178" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="208.5" font-size="10.5" fill="#94A3B8" text-anchor="end">try</text>
+<rect x="770" y="196" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.28"/>
+<rect x="788" y="196" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.44"/>
+<rect x="806" y="196" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.3"/>
+<rect x="824" y="196" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.37"/>
+<rect x="842" y="196" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.7"/>
+<rect x="860" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="878" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="196" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="226.5" font-size="10.5" fill="#94A3B8" text-anchor="end">to</text>
+<rect x="770" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.24"/>
+<rect x="788" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.37"/>
+<rect x="806" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.26"/>
+<rect x="824" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.31"/>
+<rect x="842" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.38"/>
+<rect x="860" y="214" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.72"/>
+<rect x="878" y="214" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="896" y="214" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="214" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="214" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="214" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="244.5" font-size="10.5" fill="#94A3B8" text-anchor="end">learn</text>
+<rect x="770" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.16"/>
+<rect x="788" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.22"/>
+<rect x="806" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.17"/>
+<rect x="824" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.19"/>
+<rect x="842" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.22"/>
+<rect x="860" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.26"/>
+<rect x="878" y="232" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.9"/>
+<rect x="896" y="232" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="914" y="232" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="232" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="232" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="262.5" font-size="10.5" fill="#94A3B8" text-anchor="end">what</text>
+<rect x="770" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.17"/>
+<rect x="788" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.23"/>
+<rect x="806" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.18"/>
+<rect x="824" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.2"/>
+<rect x="842" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.24"/>
+<rect x="860" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.28"/>
+<rect x="878" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.61"/>
+<rect x="896" y="250" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.62"/>
+<rect x="914" y="250" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="932" y="250" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="250" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="280.5" font-size="10.5" fill="#94A3B8" text-anchor="end">they</text>
+<rect x="770" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.16"/>
+<rect x="788" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.21"/>
+<rect x="806" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.16"/>
+<rect x="824" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.18"/>
+<rect x="842" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.21"/>
+<rect x="860" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.25"/>
+<rect x="878" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.52"/>
+<rect x="896" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.35"/>
+<rect x="914" y="268" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.66"/>
+<rect x="932" y="268" width="17" height="17" rx="2.5" fill="#111827"/>
+<rect x="950" y="268" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="298.5" font-size="10.5" fill="#94A3B8" text-anchor="end">should</text>
+<rect x="770" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.15"/>
+<rect x="788" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.19"/>
+<rect x="806" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.15"/>
+<rect x="824" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.17"/>
+<rect x="842" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.19"/>
+<rect x="860" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.22"/>
+<rect x="878" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.43"/>
+<rect x="896" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.3"/>
+<rect x="914" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.36"/>
+<rect x="932" y="286" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.69"/>
+<rect x="950" y="286" width="17" height="17" rx="2.5" fill="#111827"/>
+<text class="mono" x="762" y="316.5" font-size="10.5" fill="#94A3B8" text-anchor="end">learn</text>
+<rect x="770" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.12"/>
+<rect x="788" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.14"/>
+<rect x="806" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.12"/>
+<rect x="824" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.13"/>
+<rect x="842" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.14"/>
+<rect x="860" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.15"/>
+<rect x="878" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.26"/>
+<rect x="896" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.19"/>
+<rect x="914" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.22"/>
+<rect x="932" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.26"/>
+<rect x="950" y="304" width="17" height="17" rx="2.5" fill="#FDBA74" opacity="0.89"/>
+<rect x="768.5" y="302.5" width="200" height="20" rx="4" fill="none" stroke="#E2E8F0" stroke-width="1.3"><animate attributeName="y" values="122.5;140.5;158.5;176.5;194.5;212.5;230.5;248.5;266.5;284.5;302.5" keyTimes="0.0000;0.0719;0.1438;0.2157;0.2876;0.3595;0.4314;0.5033;0.5752;0.6471;0.7190" calcMode="discrete" dur="7.65s" repeatCount="indefinite"/><animate attributeName="width" values="20;38;56;74;92;110;128;146;164;182;200" keyTimes="0.0000;0.0719;0.1438;0.2157;0.2876;0.3595;0.4314;0.5033;0.5752;0.6471;0.7190" calcMode="discrete" dur="7.65s" repeatCount="indefinite"/></rect>
+</svg>
